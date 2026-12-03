@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Dependencies
+
+- Bump Java SDK from v8.53.0 to v8.67.0 ([#72](https://github.com/trananh1992/sentry-unity/pull/72))
+  - [changelog](https://github.com/getsentry/sentry-java/blob/main/CHANGELOG.md#8670)
+  - [diff](https://github.com/getsentry/sentry-java/compare/8.53.0...8.67.0)
+
 ## 4.9.0
 
 ### Features
