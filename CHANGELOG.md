@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Dependencies
+
+- Bump Cocoa SDK from v9.26.0 to v9.36.1 ([#74](https://github.com/trananh1992/sentry-unity/pull/74))
+  - [changelog](https://github.com/getsentry/sentry-cocoa/blob/main/CHANGELOG.md#9361)
+  - [diff](https://github.com/getsentry/sentry-cocoa/compare/9.26.0...9.36.1)
+
 ## 4.9.0
 
 ### Features
