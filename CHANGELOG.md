@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Dependencies
+
+- Bump CLI from v3.6.2 to v3.8.4 ([#76](https://github.com/trananh1992/sentry-unity/pull/76))
+  - [changelog](https://github.com/getsentry/sentry-cli/blob/master/CHANGELOG.md#384)
+  - [diff](https://github.com/getsentry/sentry-cli/compare/3.6.2...3.8.4)
+
 ## 4.9.0
 
 ### Features
